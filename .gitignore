@@ -1,0 +1,22 @@
+# Frappe / Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+venv/
+.venv/
+
+# Bench local (solo si montas un bench completo en la raíz del repo)
+sites/
+logs/
+
+# IDE
+.idea/
+.vscode/
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db

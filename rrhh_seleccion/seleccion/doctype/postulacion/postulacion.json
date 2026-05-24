@@ -1,0 +1,148 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "autoname": "format:SEL-{#####}",
+ "creation": "2026-01-01 12:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_link",
+  "job_applicant",
+  "job_opening",
+  "numero_documento",
+  "column_break_1",
+  "proceso_estado",
+  "tiene_vehiculo",
+  "decision_final",
+  "section_break_docs",
+  "documentos",
+  "section_break_hist",
+  "historial"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_link",
+   "fieldtype": "Section Break",
+   "label": "Postulaci\u00f3n"
+  },
+  {
+   "fieldname": "job_applicant",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Job Applicant",
+   "options": "Job Applicant",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "job_opening",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Job Opening",
+   "options": "Job Opening",
+   "reqd": 1
+  },
+  {
+   "fieldname": "numero_documento",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "N\u00famero documento (c\u00e9dula)",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "proceso_estado",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Estado del proceso",
+   "options": "submitted\ndocument_review\ninterview\noccupational_exam\nselected\nrejected\nhired",
+   "default": "submitted",
+   "reqd": 1
+  },
+  {
+   "fieldname": "tiene_vehiculo",
+   "fieldtype": "Check",
+   "label": "Tiene veh\u00edculo"
+  },
+  {
+   "fieldname": "decision_final",
+   "fieldtype": "Select",
+   "label": "Decisi\u00f3n final",
+   "options": "\ncontinuar\nespera\nrechazo\ncontratacion"
+  },
+  {
+   "fieldname": "section_break_docs",
+   "fieldtype": "Section Break",
+   "label": "Documentaci\u00f3n"
+  },
+  {
+   "fieldname": "documentos",
+   "fieldtype": "Table",
+   "label": "Documentos",
+   "options": "Documento Postulante"
+  },
+  {
+   "fieldname": "section_break_hist",
+   "fieldtype": "Section Break",
+   "label": "Historial"
+  },
+  {
+   "fieldname": "historial",
+   "fieldtype": "Table",
+   "label": "Historial de proceso",
+   "options": "Historial Proceso"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-01-01 12:00:00.000000",
+ "module": "Seleccion",
+ "name": "Postulacion",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "HR Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "HR User",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "job_applicant",
+ "track_changes": 1
+}

@@ -1,0 +1,89 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "autoname": "hash",
+ "creation": "2026-01-01 12:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "postulacion",
+  "job_applicant",
+  "ips",
+  "canal_contacto",
+  "tipos_examen",
+  "solicitud_adjunto",
+  "resultado",
+  "recomendaciones",
+  "clasificacion"
+ ],
+ "fields": [
+  {
+   "fieldname": "postulacion",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Postulacion",
+   "options": "Postulacion",
+   "reqd": 1
+  },
+  {
+   "fieldname": "job_applicant",
+   "fieldtype": "Link",
+   "label": "Job Applicant",
+   "options": "Job Applicant"
+  },
+  {
+   "fieldname": "ips",
+   "fieldtype": "Data",
+   "label": "IPS / proveedor"
+  },
+  {
+   "fieldname": "canal_contacto",
+   "fieldtype": "Small Text",
+   "label": "Canal de contacto (correo, etc.)"
+  },
+  {
+   "fieldname": "tipos_examen",
+   "fieldtype": "Small Text",
+   "label": "Tipos de examen solicitados"
+  },
+  {
+   "fieldname": "solicitud_adjunto",
+   "fieldtype": "Attach",
+   "label": "Solicitud / formato generado"
+  },
+  {
+   "fieldname": "resultado",
+   "fieldtype": "Text Editor",
+   "label": "Resultado recibido"
+  },
+  {
+   "fieldname": "recomendaciones",
+   "fieldtype": "Text Editor",
+   "label": "Recomendaciones"
+  },
+  {
+   "fieldname": "clasificacion",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Clasificaci\u00f3n",
+   "options": "pending\napt\nnot_apt\napt_with_restrictions",
+   "default": "pending",
+   "reqd": 1
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "links": [],
+ "modified": "2026-01-01 12:00:00.000000",
+ "module": "Seleccion",
+ "name": "Evaluacion Ocupacional",
+ "owner": "Administrator",
+ "permissions": [
+  {"create": 1, "delete": 1, "email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "System Manager", "share": 1, "write": 1},
+  {"create": 1, "delete": 0, "email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "HR Manager", "share": 1, "write": 1},
+  {"create": 1, "delete": 0, "email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "HR User", "share": 1, "write": 1}
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

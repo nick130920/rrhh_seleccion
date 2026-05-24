@@ -1,0 +1,6 @@
+recursive-include rrhh_seleccion *.json
+recursive-include rrhh_seleccion *.md
+recursive-include rrhh_seleccion *.py
+recursive-include rrhh_seleccion *.html
+recursive-include rrhh_seleccion *.css
+recursive-include rrhh_seleccion *.svg

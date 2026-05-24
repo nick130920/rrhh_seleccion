@@ -1,0 +1,89 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "autoname": "hash",
+ "creation": "2026-01-01 12:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "postulacion",
+  "estado_general",
+  "estructura_org",
+  "mision_vision",
+  "reglamento_interno",
+  "politicas",
+  "contrato_adjunto",
+  "notas"
+ ],
+ "fields": [
+  {
+   "fieldname": "postulacion",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Postulacion",
+   "options": "Postulacion",
+   "reqd": 1
+  },
+  {
+   "fieldname": "estado_general",
+   "fieldtype": "Select",
+   "label": "Estado",
+   "options": "not_started\nin_progress\ncompleted",
+   "default": "not_started",
+   "reqd": 1
+  },
+  {
+   "fieldname": "estructura_org",
+   "fieldtype": "Select",
+   "label": "Estructura organizacional",
+   "options": "pending\nin_progress\ncompleted",
+   "default": "pending"
+  },
+  {
+   "fieldname": "mision_vision",
+   "fieldtype": "Select",
+   "label": "Misi\u00f3n y visi\u00f3n",
+   "options": "pending\nin_progress\ncompleted",
+   "default": "pending"
+  },
+  {
+   "fieldname": "reglamento_interno",
+   "fieldtype": "Select",
+   "label": "Reglamento interno",
+   "options": "pending\nin_progress\ncompleted",
+   "default": "pending"
+  },
+  {
+   "fieldname": "politicas",
+   "fieldtype": "Select",
+   "label": "Pol\u00edticas corporativas",
+   "options": "pending\nin_progress\ncompleted",
+   "default": "pending"
+  },
+  {
+   "fieldname": "contrato_adjunto",
+   "fieldtype": "Attach",
+   "label": "Constancia / contrato socializado"
+  },
+  {
+   "fieldname": "notas",
+   "fieldtype": "Text Editor",
+   "label": "Notas"
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "links": [],
+ "modified": "2026-01-01 12:00:00.000000",
+ "module": "Seleccion",
+ "name": "Induccion Organizacional",
+ "owner": "Administrator",
+ "permissions": [
+  {"create": 1, "delete": 1, "email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "System Manager", "share": 1, "write": 1},
+  {"create": 1, "delete": 0, "email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "HR Manager", "share": 1, "write": 1},
+  {"create": 1, "delete": 0, "email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "HR User", "share": 1, "write": 1}
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

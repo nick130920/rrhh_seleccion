@@ -1,0 +1,88 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "autoname": "hash",
+ "creation": "2026-01-01 12:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "postulacion",
+  "manual_funciones",
+  "cronograma",
+  "materiales_teoricos",
+  "fase_teorica_estado",
+  "fase_practica_habilitada",
+  "fase_practica_estado",
+  "observaciones_practica",
+  "evidencias_practica"
+ ],
+ "fields": [
+  {
+   "fieldname": "postulacion",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Postulacion",
+   "options": "Postulacion",
+   "reqd": 1
+  },
+  {
+   "fieldname": "manual_funciones",
+   "fieldtype": "Text Editor",
+   "label": "Manual de funciones (resumen / enlace)"
+  },
+  {
+   "fieldname": "cronograma",
+   "fieldtype": "Text Editor",
+   "label": "Plan o cronograma de actividades"
+  },
+  {
+   "fieldname": "materiales_teoricos",
+   "fieldtype": "Attach",
+   "label": "Material de apoyo fase te\u00f3rica"
+  },
+  {
+   "fieldname": "fase_teorica_estado",
+   "fieldtype": "Select",
+   "label": "Fase te\u00f3rica",
+   "options": "not_started\nin_progress\ncompleted",
+   "default": "not_started"
+  },
+  {
+   "fieldname": "fase_practica_habilitada",
+   "fieldtype": "Check",
+   "label": "Fase pr\u00e1ctica habilitada"
+  },
+  {
+   "fieldname": "fase_practica_estado",
+   "fieldtype": "Select",
+   "label": "Fase pr\u00e1ctica",
+   "options": "not_started\nin_progress\ncompleted",
+   "default": "not_started"
+  },
+  {
+   "fieldname": "observaciones_practica",
+   "fieldtype": "Text Editor",
+   "label": "Observaciones / anotaciones fase pr\u00e1ctica"
+  },
+  {
+   "fieldname": "evidencias_practica",
+   "fieldtype": "Attach",
+   "label": "Evidencias fase pr\u00e1ctica"
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "links": [],
+ "modified": "2026-01-01 12:00:00.000000",
+ "module": "Seleccion",
+ "name": "Induccion Funcional",
+ "owner": "Administrator",
+ "permissions": [
+  {"create": 1, "delete": 1, "email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "System Manager", "share": 1, "write": 1},
+  {"create": 1, "delete": 0, "email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "HR Manager", "share": 1, "write": 1},
+  {"create": 1, "delete": 0, "email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "HR User", "share": 1, "write": 1}
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

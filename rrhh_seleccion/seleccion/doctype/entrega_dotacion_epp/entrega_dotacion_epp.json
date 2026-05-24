@@ -1,0 +1,73 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "autoname": "hash",
+ "creation": "2026-01-01 12:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "postulacion",
+  "fecha_entrega",
+  "responsable",
+  "items_detalle",
+  "formato_adjunto",
+  "estado_entrega"
+ ],
+ "fields": [
+  {
+   "fieldname": "postulacion",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Postulacion",
+   "options": "Postulacion",
+   "reqd": 1
+  },
+  {
+   "fieldname": "fecha_entrega",
+   "fieldtype": "Date",
+   "label": "Fecha de entrega",
+   "reqd": 1
+  },
+  {
+   "fieldname": "responsable",
+   "fieldtype": "Link",
+   "label": "Responsable",
+   "options": "User",
+   "reqd": 1
+  },
+  {
+   "fieldname": "items_detalle",
+   "fieldtype": "Text Editor",
+   "label": "\u00cdtems entregados (dotaci\u00f3n y EPP)"
+  },
+  {
+   "fieldname": "formato_adjunto",
+   "fieldtype": "Attach",
+   "label": "Constancia / formato firmado"
+  },
+  {
+   "fieldname": "estado_entrega",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Estado",
+   "options": "draft\nconfirmed",
+   "default": "draft",
+   "reqd": 1
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "links": [],
+ "modified": "2026-01-01 12:00:00.000000",
+ "module": "Seleccion",
+ "name": "Entrega Dotacion EPP",
+ "owner": "Administrator",
+ "permissions": [
+  {"create": 1, "delete": 1, "email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "System Manager", "share": 1, "write": 1},
+  {"create": 1, "delete": 0, "email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "HR Manager", "share": 1, "write": 1},
+  {"create": 1, "delete": 0, "email": 1, "export": 1, "print": 1, "read": 1, "report": 1, "role": "HR User", "share": 1, "write": 1}
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

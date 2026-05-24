@@ -1,0 +1,18 @@
+{% extends "templates/web.html" %}
+
+{% block title %}{{ _("Selección — Portal del candidato") }}{% endblock %}
+
+{% block page_content %}
+<div class="rrhh-seleccion-portal">
+	<div class="rrhh-seleccion-hero">
+		<h1>{{ _("Selección y preingreso") }}</h1>
+		<p class="lead">{{ _("Portal del candidato — módulo distinto a Frappe HR (/jobs).") }}</p>
+	</div>
+	<section class="rrhh-seleccion-card">
+		<h2>{{ _("Consultar estado") }}</h2>
+		<p>{{ _("Use el código SEL- recibido al radicar o su número de documento.") }}</p>
+		<pre class="rrhh-seleccion-code">GET /api/method/rrhh_seleccion.api.consultar.consultar_estado?codigo_seguimiento=SEL-00001</pre>
+		<p><a href="/jobs">{{ _("Ir a vacantes (Frappe HR)") }}</a></p>
+	</section>
+</div>
+{% endblock %}

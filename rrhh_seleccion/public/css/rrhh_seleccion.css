@@ -1,0 +1,34 @@
+/* Identidad visual módulo Selección (CA-UI) — acento teal, distinto del Desk HRMS */
+.rrhh-seleccion-hero {
+	background: linear-gradient(135deg, #0f766e 0%, #134e4a 100%);
+	color: #ecfeff;
+	padding: 2rem 1.5rem;
+	border-radius: 0.5rem;
+	margin-bottom: 1.5rem;
+}
+.rrhh-seleccion-hero h1 {
+	margin: 0 0 0.5rem 0;
+	font-size: 1.75rem;
+}
+.rrhh-seleccion-hero .lead {
+	margin: 0;
+	opacity: 0.95;
+}
+.rrhh-seleccion-card {
+	border: 2px solid #0f766e;
+	border-radius: 0.5rem;
+	padding: 1.25rem;
+	background: #f0fdfa;
+}
+.rrhh-seleccion-card h2 {
+	color: #115e59;
+	margin-top: 0;
+}
+.rrhh-seleccion-code {
+	background: #042f2e;
+	color: #ccfbf1;
+	padding: 1rem;
+	border-radius: 0.35rem;
+	overflow-x: auto;
+	font-size: 0.85rem;
+}

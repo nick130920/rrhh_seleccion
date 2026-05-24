@@ -1,0 +1,162 @@
+{
+ "app": "rrhh_seleccion",
+ "charts": [],
+ "content": "[{\"id\":\"hdr1\",\"type\":\"header\",\"data\":{\"text\":\"Selección y preingreso\",\"level\":4,\"col\":12}},{\"id\":\"sh1\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Postulacion\",\"col\":3}},{\"id\":\"sh2\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Evaluacion Ocupacional\",\"col\":3}},{\"id\":\"sh3\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Induccion Organizacional\",\"col\":3}},{\"id\":\"sh4\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Induccion Funcional\",\"col\":3}},{\"id\":\"sh5\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Entrega Dotacion EPP\",\"col\":3}},{\"id\":\"sh6\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Portal candidato\",\"col\":3}},{\"id\":\"sp1\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"c1\",\"type\":\"card\",\"data\":{\"card_name\":\"Maestros\",\"col\":4}}]",
+ "creation": "2026-05-23 12:00:00.000000",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "organization",
+ "idx": 0,
+ "is_hidden": 0,
+ "label": "Selección y Preingreso",
+ "links": [
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Maestros",
+   "link_count": 7,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Postulacion",
+   "link_count": 0,
+   "link_to": "Postulacion",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Evaluacion Ocupacional",
+   "link_count": 0,
+   "link_to": "Evaluacion Ocupacional",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Induccion Organizacional",
+   "link_count": 0,
+   "link_to": "Induccion Organizacional",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Induccion Funcional",
+   "link_count": 0,
+   "link_to": "Induccion Funcional",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Entrega Dotacion EPP",
+   "link_count": 0,
+   "link_to": "Entrega Dotacion EPP",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Job Applicant",
+   "link_count": 0,
+   "link_to": "Job Applicant",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Job Opening",
+   "link_count": 0,
+   "link_to": "Job Opening",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2026-05-23 12:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Seleccion",
+ "name": "Seleccion Preingreso",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "restrict_to_domain": "",
+ "roles": [],
+ "sequence_id": 22.0,
+ "shortcuts": [
+  {
+   "color": "Teal",
+   "doc_view": "List",
+   "label": "Postulacion",
+   "link_to": "Postulacion",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Teal",
+   "doc_view": "List",
+   "label": "Evaluacion Ocupacional",
+   "link_to": "Evaluacion Ocupacional",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Teal",
+   "doc_view": "List",
+   "label": "Induccion Organizacional",
+   "link_to": "Induccion Organizacional",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Teal",
+   "doc_view": "List",
+   "label": "Induccion Funcional",
+   "link_to": "Induccion Funcional",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Teal",
+   "doc_view": "List",
+   "label": "Entrega Dotacion EPP",
+   "link_to": "Entrega Dotacion EPP",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Green",
+   "doc_view": "",
+   "format": "",
+   "label": "Portal candidato",
+   "link_to": "",
+   "stats_filter": "[]",
+   "type": "URL",
+   "url": "/seleccion"
+  }
+ ],
+ "title": "Selección y Preingreso",
+ "type": "Workspace"
+}
